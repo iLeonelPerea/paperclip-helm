@@ -125,8 +125,9 @@ postgresql:
   enabled: true
   image:
     repository: postgres
-    tag: "16-alpine"
-    digest: "sha256:4e6e670bb069649261c9c18031f0aded7bb249a5b6664ddec29c013a89310d50"
+    # 2026-12-23: 16.13 -> 16.16 (parches de seguridad de tres versiones), mismo Alpine 3.23.
+    tag: "16.16-alpine3.23"
+    digest: "sha256:9cd3f3bf488bc5b8baa92709d87b7dfd903e6f479bddc87052ffc34adcedfa06"
     pullPolicy: IfNotPresent
   persistence:
     enabled: true
